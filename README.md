@@ -28,7 +28,7 @@ A curated collection of my completed **Microsoft** professional certificates, ha
 
 ## 👤 Connect with Me
 
-- **LinkedIn:** [Anshul Kumar Singh](https://www.linkedin.com/in/your-linkedin-url)
+- **LinkedIn:** [Anshul Kumar Singh](https://www.linkedin.com/in/anshulworld)
 - **GitHub:** [@Anshulworld](https://github.com/Anshulworld)
 - **Portfolio:** [anshulworld.github.io](https://anshulworld.github.io/)
 - **Kaggle:** [@anshulworld](https://www.kaggle.com/anshulworld)
